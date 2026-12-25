@@ -2,6 +2,8 @@
 
 Spotify3DS lets you use your 3DS as a Spotify remote, with playback controls, library browsing, and synchronised lyrics.
 
+<a href="https://github.com/avncharlie/spotify3ds/releases/tag/1.5.3"><img src="https://img.shields.io/github/downloads/avncharlie/Spotify3DS/total?label=Downloads&color=007EC6" alt="Downloads"></a>
+
 https://github.com/user-attachments/assets/caf41073-3456-4d9f-a95f-36ef5e7e0b57
 <!--https://github.com/user-attachments/assets/de96f312-1107-42eb-a012-5f5bdfdea7f2-->
 
